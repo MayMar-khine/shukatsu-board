@@ -312,6 +312,15 @@ $("#import-file").onchange=async e=>{
   e.target.value="";
 };
 rows=load()||[];loaded=true;render();
+// ---- sync: data.json in the repo is the shared copy. A newer one replaces this browser's board. ----
+(async()=>{try{
+  const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;
+  const j=await r.json();const list=Array.isArray(j)?j:j.companies;if(!Array.isArray(list))return;
+  const ver=j.exportedAt||"";if(ver&&localStorage.getItem("shukatsu-board-synced")===ver)return;
+  rows=list.filter(x=>x&&x.id&&x.company);persist();
+  try{localStorage.setItem("shukatsu-board-synced",ver)}catch(e){}
+  render();$("#status").textContent=`Loaded ${rows.length} companies from the latest update (${ver.slice(0,10)}).`;$("#status").className="status";
+}catch(e){}})();
 window.addEventListener("storage",e=>{if(e.key===KEY){rows=load()||[];render()}});
 </script>
 

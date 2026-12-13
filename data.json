@@ -1,6 +1,6 @@
 {
   "app": "shukatsu-board",
-  "exportedAt": "2026-11-12T10:00:00Z",
+  "exportedAt": "2026-12-13T10:30:00Z",
   "companies": [
     {
       "company": "Apple Japan",
@@ -36,34 +36,34 @@
     },
     {
       "company": "Bosch Japan",
-      "deadline": "",
+      "deadline": "2026-12-13",
       "housing": "社宅, pay ~25% (~¥20k at ¥80k cap) until ~30",
       "interest": 3,
       "kind": "grad",
       "link": "",
       "location": "Yokohama (センター南)",
-      "next": "Pick a department (ESB/ESJ/ESS)",
-      "notes": "Attended the Nov 4 VM briefing. Software-focused depts: ESB-JP (base SW), ESJ-JP (brake SW), ESS-JP (steering SW).",
+      "next": "Submit technical ES + optional video by 12/13 23:59",
+      "notes": "ES finalized and reviewed by mentor (星さん) and recruiter 小相沢さん (\"十分に合格レベル\"). 1st choice VM, 2nd XC. 軸: ソフトウェアで人々の安全な移動を支える. Video script ready. Bosch Vietnam Global Internship (HHC, VM2) Aug–Sep 2026.",
       "pay": "~¥4–5M year 1",
-      "role": "Vehicle Motion / XC Development",
-      "stage": "interested",
-      "updatedAt": "2026-11-12T10:00:00Z",
+      "role": "VM 開発職 SW engineer (brake/steering, VM3); 2nd choice XC",
+      "stage": "preparing",
+      "updatedAt": "2026-12-13T10:30:00Z",
       "id": "bosch"
     },
     {
       "company": "Fujitsu",
       "deadline": "",
       "housing": "Up to ¥33k/month, or ~¥10k dorm for 3 years",
-      "interest": 2,
+      "interest": 3,
       "kind": "grad",
       "link": "",
       "location": "",
-      "next": "",
-      "notes": "Currently in a Fujitsu internship (AWS migration project for a financial client).",
+      "next": "Got the 早期案内 (early selection invite) on 12/13. Check the next step and its deadline",
+      "notes": "Received 早期案内 on 2026-12-13 after the Fujitsu Group paid internship (AWS migration project for a financial client).",
       "pay": "Depends on job",
       "role": "New grad (job-based)",
-      "stage": "interested",
-      "updatedAt": "2026-11-12T10:00:00Z",
+      "stage": "preparing",
+      "updatedAt": "2026-12-13T10:30:00Z",
       "id": "fujitsu"
     },
     {
@@ -90,12 +90,12 @@
       "kind": "grad",
       "link": "",
       "location": "Tokyo",
-      "next": "",
-      "notes": "",
+      "next": "1st interview: proposed 12/16 (Wed) as first choice; confirm the date",
+      "notes": "Passed document screening (書類選考通過). Sent interview date options 12/16–12/22.",
       "pay": "~¥4M year 1 (estimate)",
       "role": "",
-      "stage": "interested",
-      "updatedAt": "2026-11-12T10:00:00Z",
+      "stage": "interview",
+      "updatedAt": "2026-12-13T10:30:00Z",
       "id": "sap"
     },
     {
@@ -113,6 +113,22 @@
       "stage": "interested",
       "updatedAt": "2026-11-12T10:00:00Z",
       "id": "siemens"
+    },
+    {
+      "id": "salesforce",
+      "company": "Salesforce Japan",
+      "deadline": "",
+      "housing": "",
+      "interest": 2,
+      "kind": "grad",
+      "link": "https://www.salesforce.com/jp/company/careers/university-homepage/",
+      "location": "Tokyo (hybrid)",
+      "next": "Register on My Page, check 28卒 deadline, write ES",
+      "notes": "Last year's final deadline was early January. Flow: ES, 玉手箱, 1st interview (manager), 2nd (presentation 'Why Salesforce should hire me' + Q&A). Fluent Japanese required.",
+      "pay": "¥400k/month, ~¥5.04M year 1 (27卒)",
+      "role": "Solution Engineer (技術営業, 2028 new grad)",
+      "stage": "preparing",
+      "updatedAt": "2026-12-10T11:25:00Z"
     }
   ]
 }
